@@ -1,4 +1,3 @@
-import { LABS } from "../data/labs";
 import { SITE } from "../data/site";
 import { ARTICLES } from "../data/articles";
 import { ExternalLink } from "./ExternalLink";
