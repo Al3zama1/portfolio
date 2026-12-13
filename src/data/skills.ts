@@ -8,6 +8,7 @@ export const TOOLS: string[] = [
   "Cisco IOS",
   "Wireshark",
   "Linux",
+  "MAC",
   "Windows",
   "VMWare Workstation",
   "Git",
