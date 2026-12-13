@@ -11,9 +11,9 @@ export function LabCard({ lab }: { lab: Lab }) {
   return (
     <article className="flex flex-col overflow-hidden rounded-[18px] border border-line bg-surface transition hover:-translate-y-1 hover:border-accent">
       <div className={`relative h-40 ${THUMBS[lab.thumb]}`}>
-        <span className="absolute top-3 left-3 rounded-full border border-line bg-bg/70 px-2.5 py-1 font-mono text-xs">
+        {/* <span className="absolute top-3 left-3 rounded-full border border-line bg-bg/70 px-2.5 py-1 font-mono text-xs">
           {lab.label}
-        </span>
+        </span> */}
       </div>
 
       <div className="px-[18px] pt-[18px] pb-2">

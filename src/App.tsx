@@ -3,7 +3,9 @@ import { Contact } from "./components/Contact";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { Projects } from "./components/Projects";
+import { Articles } from "./components/Articles";
 import { Skills } from "./components/Skills";
+import { TutorialVideos } from "./components/TutorialVideos";
 import { WhatLabsShow } from "./components/WhatLabsShow";
 import { SITE } from "./data/site";
 
@@ -15,8 +17,10 @@ export default function App() {
         <Hero />
         <About />
         <Projects />
+        <Articles />
+        {/* <TutorialVideos /> */}
         <Skills />
-        <WhatLabsShow />
+        {/* <WhatLabsShow /> */}
         <Contact />
       </main>
       <footer className="py-10 text-center text-sm text-muted">

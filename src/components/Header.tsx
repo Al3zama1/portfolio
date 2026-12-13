@@ -6,8 +6,10 @@ import { ExternalLink } from "./ExternalLink";
 const NAV = [
   { id: "about", label: "About" },
   { id: "projects", label: "Projects" },
+  { id: "articles", label: "Articles" },
+  // { id: "videos", label: "Tutorials" },
   { id: "skills", label: "Skills" },
-  { id: "labs", label: "What Labs Show" },
+  // { id: "labs", label: "What Labs Show" },
   { id: "contact", label: "Contact" },
 ];
 

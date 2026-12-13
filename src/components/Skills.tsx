@@ -5,6 +5,7 @@ export function Skills() {
   return (
     <Section
       id="skills"
+      tinted
       eyebrow="Capability"
       title="Skills & Technologies"
       intro="Everything below is taken from the labs on this page. There are deliberately no percentages or star ratings. A skill is either practised in a documented lab here, or it is not listed."
