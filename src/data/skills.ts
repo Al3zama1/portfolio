@@ -10,7 +10,7 @@ export const TOOLS: string[] = [
   "Linux",
   "macOS",
   "Windows",
-  "VMWare Workstation",
+  "VMware Workstation",
   "Git",
 ];
 

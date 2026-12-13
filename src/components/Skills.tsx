@@ -8,7 +8,7 @@ export function Skills() {
       tinted
       eyebrow="Capability"
       title="Skills & Technologies"
-      intro="Everything below is taken from the labs on this page. There are deliberately no percentages or star ratings. A skill is either practised in a documented lab here, or it is not listed."
+      intro="Everything below is taken from the labs on this page. There are deliberately no percentages or star ratings. A skill is either practiced in a documented lab here, or it is not listed."
     >
       <div className="eyebrow mb-2">Tools &amp; technologies across these labs</div>
       <div className="mt-2.5 mb-6 flex flex-wrap gap-2.5">

@@ -52,7 +52,7 @@ export function Contact() {
         <div className="callout col-span-full mt-1 flex gap-3.5">
           <span className="text-muted">ⓘ</span>
           <span>
-            <b>Availability:</b> open to entry-level roles. I usually reply within one to two business days.
+            <b>Availability:</b> Open to IT support, helpdesk, and network roles. I usually reply within one to two business days.
           </span>
         </div>
       </div>
