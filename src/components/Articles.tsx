@@ -59,14 +59,14 @@ export function Articles() {
         })}
       </div>
 
-      {SITE.youtubeUrl && (
+      {/* {SITE.youtubeUrl && (
         <div className="mt-8 flex flex-wrap items-center gap-4">
           <ExternalLink className="btn" href={SITE.learnUrl}>
             Read more on my knowledge base ↗
           </ExternalLink>
           <span className="text-sm text-muted">More in-depth articles and lab walkthroughs</span>
         </div>
-      )}
+      )} */}
     </Section>
   );
 }
