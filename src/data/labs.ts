@@ -51,7 +51,7 @@ export const LABS: Lab[] = [
     category: "Active Directory / Windows Server / Helpdesk",
     description:
       "A Windows domain built from scratch with DNS, DHCP, Group Policy and file shares, then run like a helpdesk with delegated administrative rights.",
-    chips: ["VMware Workstation", "Windows Server", "Windows 10/11", "Active Directory", "DNS", "DHCP", "Group Policy", "PowerShell"],
+    chips: ["VMware Workstation", "Windows Server", "Windows 10/11", "Active Directory", "DNS", "DHCP", "Organizational Units", "Group Policy"],
     walkthrough: "https://learn.withabran.com/labs/portfolio/active-directory-domain-build-and-helpdesk-administration/",
     video: "",
     github: "https://github.com/Al3zama1/knowledge/tree/main/Labs/Portfolio/Active%20Directory%20Domain%20Build%20and%20Helpdesk%20Administration",
