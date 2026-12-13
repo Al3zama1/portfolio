@@ -1,4 +1,4 @@
-import { SITE } from "../data/site";
+// import { SITE } from "../data/site";
 import { ARTICLES } from "../data/articles";
 import { ExternalLink } from "./ExternalLink";
 import { Section } from "./Section";
