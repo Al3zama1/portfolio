@@ -11,6 +11,7 @@ export const SITE = {
   linkedinUrl: "https://www.linkedin.com/in/abranlezama/",
   linkedinLabel: "linkedin.com/in/abranlezama",
   youtubeUrl: "https://www.youtube.com/@AbranLezama",
+  youtubeLabel: "youtube.com/@AbranLezama",
   githubUrl: "https://github.com/Al3zama1",
   githubLabel: "github.com/Al3zama1",
 } as const;

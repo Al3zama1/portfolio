@@ -12,7 +12,7 @@ export function Contact() {
   const rows: Row[] = [
     { icon: "@", label: "Email", value: SITE.email, href: `mailto:${SITE.email}` },
     { icon: "in", label: "LinkedIn", value: SITE.linkedinLabel, href: SITE.linkedinUrl },
-    { icon: "yt", label: "YouTube", value: SITE.brand, href: SITE.youtubeUrl },
+    { icon: "yt", label: "YouTube", value: SITE.youtubeLabel, href: SITE.youtubeUrl },
     { icon: "gh", label: "GitHub", value: SITE.githubLabel, href: SITE.githubUrl },
     { icon: "kb", label: "Knowledge base", value: SITE.learnLabel, href: SITE.learnUrl },
   ];

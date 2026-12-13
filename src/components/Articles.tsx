@@ -61,7 +61,7 @@ export function Articles() {
 
       {SITE.youtubeUrl && (
         <div className="mt-8 flex flex-wrap items-center gap-4">
-          <ExternalLink className="btn" href={SITE.learnLabel}>
+          <ExternalLink className="btn" href={SITE.learnUrl}>
             Read more on my knowledge base ↗
           </ExternalLink>
           <span className="text-sm text-muted">More in-depth articles and lab walkthroughs</span>

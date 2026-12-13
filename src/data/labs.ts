@@ -38,7 +38,7 @@ export const LABS: Lab[] = [
     description:
       "A redundant office network with six VLANs, load-balanced spanning tree, EtherChannel, port security, DHCP snooping, ACL-controlled access and SSH-only management.",
     chips: ["STP", "Trunking", "EtherChannel", "FHRP", "OSPF", "ACLs", "NAT", "DAI", "DHCP Snooping", "DHCP"],
-    walkthrough: lab("/portfolio/secure-multi-vlan-office-network"),
+    walkthrough: lab("/portfolio/multi-vlan-office-network"),
     video: "",
     github: "https://github.com/Al3zama1/knowledge/tree/main/Labs/Portfolio/Multi-VLAN%20Office%20Network",
     coming: 'Video walkthrough coming soon'
