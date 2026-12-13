@@ -26,7 +26,7 @@ export const TOOLS: string[] = [
 // ];
 
 export const SKILL_GROUPS: SkillGroup[] = [
-  { title: "Switching & VLANs", items: ["VLSM addressing", "VLANs & trunking", "Rapid PVST+", "EtherChannel (LACP)", "Inter-VLAN routing", "SVIS"] },
+  { title: "Switching & VLANs", items: ["VLSM addressing", "VLANs & trunking", "Rapid PVST+", "EtherChannel (LACP)", "Inter-VLAN routing", "SVIs"] },
   { title: "Routing", items: ["OSPF", "HSRP", "NAT / PAT"] },
   { title: "Network Security", items: ["Port security", "DHCP snooping & DAI", "ACLs", "Network segmentation", "Device hardening"] },
   // { title: "Network Services", items: ["DNS (BIND9)", "DHCP", "RADIUS", "NTP", "QoS marking"] },

@@ -30,17 +30,17 @@ const lab = (slug: string) => `${SITE.learnUrl}/labs/${slug}`;
 
 export const LABS: Lab[] = [
   {
-    id: "secure-multi-vlan-office-network",
+    id: "multi-vlan-office-network",
     label: "Lab 01",
     thumb: "t1",
-    title: "Secure Multi-VLAN Office Network",
+    title: "Multi-VLAN Office Network",
     category: "Switching / VLANs / Port Types / Layer 2 Security",
     description:
       "A redundant office network with six VLANs, load-balanced spanning tree, EtherChannel, port security, DHCP snooping, ACL-controlled access and SSH-only management.",
-    chips: ["STP", "Trunking", "EtherChannel", "DAI", "DHCP Snooping", "DHCP"],
+    chips: ["STP", "Trunking", "EtherChannel", "FHRP", "OSPF", "ACLs", "NAT", "DAI", "DHCP Snooping", "DHCP"],
     walkthrough: lab("/portfolio/secure-multi-vlan-office-network"),
     video: "",
-    github: "",
+    github: "https://github.com/Al3zama1/knowledge/tree/main/Labs/Portfolio/Multi-VLAN%20Office%20Network",
     coming: 'Video walkthrough coming soon'
   },
   {
@@ -50,12 +50,12 @@ export const LABS: Lab[] = [
     title: "Active Directory Domain Build",
     category: "Active Directory / Windows Server / Helpdesk",
     description:
-      "A Windows domain built from scratch with DNS, DHCP, Group Policy and file shares, then run like a helpdesk with delegated access and documented tickets",
+      "A Windows domain built from scratch with DNS, DHCP, Group Policy and file shares, then run like a helpdesk with delegated administrative rights.",
     chips: ["VMware Workstation", "Windows Server 2022", "Windows 10/11", "Active Directory", "DNS", "DHCP", "Group Policy", "PowerShell"],
-    walkthrough: "",
+    walkthrough: "https://learn.withabran.com/labs/portfolio/active-directory-domain-build-and-helpdesk-administration/",
     video: "",
-    github: "",
-    coming: "Video and lab walkthrough coming soon"
+    github: "https://github.com/Al3zama1/knowledge/tree/main/Labs/Portfolio/Active%20Directory%20Domain%20Build%20and%20Helpdesk%20Administration",
+    coming: "Video walkthrough coming soon"
   },
 
   // {
