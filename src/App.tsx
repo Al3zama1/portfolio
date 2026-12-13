@@ -5,8 +5,8 @@ import { Hero } from "./components/Hero";
 import { Projects } from "./components/Projects";
 import { Articles } from "./components/Articles";
 import { Skills } from "./components/Skills";
-import { TutorialVideos } from "./components/TutorialVideos";
-import { WhatLabsShow } from "./components/WhatLabsShow";
+// import { TutorialVideos } from "./components/TutorialVideos";
+// import { WhatLabsShow } from "./components/WhatLabsShow";
 import { SITE } from "./data/site";
 
 export default function App() {
