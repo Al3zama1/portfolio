@@ -13,8 +13,6 @@ export function Projects() {
         <>
           I build and document home labs on IT and network engineering topics to apply what I've learned and gain hands-on experience. Each lab 
           includes a <b>full walkthrough</b> in my knowledge base, the <b>configs on my GitHub</b>, and a <b>video walkthrough</b> when available.
-          {/* Documented home labs. Each card links to what’s available for that lab: the <b>full walkthrough</b> in my
-          knowledge base, a <b>video walkthrough</b> on YouTube, and the <b>configs on GitHub</b>. */}
         </>
       }
     >
