@@ -22,7 +22,7 @@ export function Hero() {
         <div className="mt-3 flex flex-wrap gap-2.5">
           <a className="btn" href="#projects">View My Labs</a>
           <ExternalLink className="btn btn-alt" href={SITE.learnUrl}>Knowledge Base ↗</ExternalLink>
-          <ExternalLink className="btn btn-alt" href="/abran-lezama-it-resume.pdf">Resume ↗</ExternalLink>
+          {/* <ExternalLink className="btn btn-alt" href="/abran-lezama-it-resume.pdf">Resume ↗</ExternalLink> */}
         </div>
         {/* <div className="mt-3 flex flex-wrap gap-2.5">
           {SITE.youtubeUrl && <ExternalLink className="" href={SITE.youtubeUrl}>YouTube Channel ↗</ExternalLink>}
