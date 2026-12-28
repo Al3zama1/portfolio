@@ -17,7 +17,8 @@ export function Hero() {
           {/* Building information technology skills through hands-on labs, detailed articles, and tutorial videos. */}
         </p>
         <p className="max-w-140 text-muted">
-          I build networks and Active Directory environments in my home lab, document every step, and explain what I learn through articles and videos.
+          I design and build home labs from the ground up, document them step by step, and turn what I learn into articles and videos that deepen my understanding and help others learn.
+          {/* I build networks and Active Directory environments in my home lab, document every step, and explain what I learn through articles and videos. */}
         </p>
         <div className="mt-3 flex flex-wrap gap-2.5">
           <a className="btn" href="#projects">View My Labs</a>
